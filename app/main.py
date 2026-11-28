@@ -55,13 +55,6 @@ async def lifespan(app: FastAPI):
         logger.error("Model card not found: %s", MODEL_CARD_PATH)
         raise RuntimeError(f"Model card not found at {MODEL_CARD_PATH}")
 
-    model_bytes = MODEL_PATH.read_bytes()
-
-    logger.info("MODEL DEBUG PATH: %s", MODEL_PATH.resolve())
-    logger.info("MODEL DEBUG SIZE: %s", len(model_bytes))
-    logger.info("MODEL DEBUG SHA256: %s", hashlib.sha256(model_bytes).hexdigest())
-    logger.info("MODEL DEBUG FIRST 32 BYTES: %s", model_bytes[:32].hex())
-
     app.state.model = joblib.load(MODEL_PATH)
 
     with MODEL_CARD_PATH.open("r", encoding="utf-8") as file:
