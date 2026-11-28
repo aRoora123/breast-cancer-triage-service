@@ -19,9 +19,7 @@ logging.basicConfig(
 logger = logging.getLogger(__name__)
 
 MODEL_PATH = Path(os.getenv("MODEL_PATH", "artifacts/model.joblib"))
-MODEL_CARD_PATH = Path(
-    os.getenv("MODEL_CARD_PATH", "artifacts/model_card.json")
-)
+MODEL_CARD_PATH = Path(os.getenv("MODEL_CARD_PATH", "artifacts/model_card.json"))
 THRESHOLD = float(os.getenv("DECISION_THRESHOLD", "0.5"))
 REDIS_HOST = os.getenv("REDIS_HOST")
 REDIS_PORT = int(os.getenv("REDIS_PORT", "6379"))
