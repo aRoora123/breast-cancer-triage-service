@@ -1,0 +1,72 @@
+{
+  "model_version": "1.0.0",
+  "model_family": "LogisticRegression",
+  "feature_names": [
+    "mean_radius",
+    "mean_texture",
+    "mean_perimeter",
+    "mean_area",
+    "mean_smoothness",
+    "mean_compactness",
+    "mean_concavity",
+    "mean_concave_points",
+    "mean_symmetry",
+    "mean_fractal_dimension",
+    "radius_error",
+    "texture_error",
+    "perimeter_error",
+    "area_error",
+    "smoothness_error",
+    "compactness_error",
+    "concavity_error",
+    "concave_points_error",
+    "symmetry_error",
+    "fractal_dimension_error",
+    "worst_radius",
+    "worst_texture",
+    "worst_perimeter",
+    "worst_area",
+    "worst_smoothness",
+    "worst_compactness",
+    "worst_concavity",
+    "worst_concave_points",
+    "worst_symmetry",
+    "worst_fractal_dimension"
+  ],
+  "feature_count": 30,
+  "seed": 42,
+  "scikit_learn_version": "1.6.1",
+  "decision_threshold": 0.5,
+  "cross_validation": {
+    "malignant_recall": 0.9696969696969697,
+    "accuracy": 0.9790964982624967,
+    "roc_auc": 0.9933761090993795
+  },
+  "test_metrics": {
+    "malignant_recall": 0.9512195121951219,
+    "accuracy": 0.9722222222222222,
+    "roc_auc": 0.9985438660356754
+  },
+  "git_commit": "292bdc6bd762df1678dbe300e2b30b1e2fd3b1ed",
+  "candidate_results": {
+    "LogisticRegression": {
+      "cv_mean": {
+        "malignant_recall": 0.9696969696969697,
+        "accuracy": 0.9790964982624967,
+        "roc_auc": 0.9933761090993795
+      },
+      "test": {
+        "malignant_recall": 0.9512195121951219,
+        "accuracy": 0.9722222222222222,
+        "roc_auc": 0.9985438660356754
+      }
+    },
+    "RandomForest": {
+      "cv_mean": {
+        "malignant_recall": 0.9272727272727274,
+        "accuracy": 0.9535952953755679,
+        "roc_auc": 0.9852582428054125
+      }
+    }
+  }
+}
